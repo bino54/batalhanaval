@@ -4,128 +4,299 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jogo Naval</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div id="board-container">
-        <div id="board-primeira">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
+    <div class="espaco">
+        <div id="board-container1">
+            <div class="titulo">Oponente</div>
+            <div class="board-letras">
+                <div class="quadrado">a</div>
+                <div class="quadrado">b</div>
+                <div class="quadrado">c</div>
+                <div class="quadrado">d</div>
+                <div class="quadrado">e</div>
+                <div class="quadrado">f</div>
+                <div class="quadrado">g</div>
+                <div class="quadrado">h</div>
+                <div class="quadrado">i</div>
+                <div class="quadrado">j</div>
+            </div>
+            <div class="board-primeira">
+                <div class="numero">1</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-segunda">
+                <div class="numero">2</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-terceira">
+                <div class="numero">3</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-quarta">
+                <div class="numero">4</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-quinta">
+                <div class="numero">5</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-sexta">
+                <div class="numero">6</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-sete">
+                <div class="numero">7</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-oito">
+                <div class="numero">8</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-nove">
+                <div class="numero">9</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-decima">
+                <div class="numero">10</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
         </div>
-        <div id="board-segunda">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-terceira">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-quarta">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-quinta">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-sexta">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-setima">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-oitava">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-nona">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-        <div id="board-decima">
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
-            <div></div>
+        <div id="board-container2">
+            <div class="titulo">Meu Campo</div>
+            <div class="board-letras">
+                <div class="quadrado">a</div>
+                <div class="quadrado">b</div>
+                <div class="quadrado">c</div>
+                <div class="quadrado">d</div>
+                <div class="quadrado">e</div>
+                <div class="quadrado">f</div>
+                <div class="quadrado">g</div>
+                <div class="quadrado">h</div>
+                <div class="quadrado">i</div>
+                <div class="quadrado">j</div>
+            </div>
+            <div class="board-primeira">
+                <div class="numero">1</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-segunda">
+                <div class="numero">2</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-terceira">
+                <div class="numero">3</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-quarta">
+                <div class="numero">4</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-quinta">
+                <div class="numero">5</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-sexta">
+                <div class="numero">6</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-sete">
+                <div class="numero">7</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-oito">
+                <div class="numero">8</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-nove">
+                <div class="numero">9</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
+            <div class="board-decima">
+                <div class="numero">10</div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+                <div class="quadrado"></div>
+            </div>
         </div>
     </div>
 </body>

@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.espaco{
+    display: flex;
+    justify-content: space-around;
+}
+
+.quadrado{
+    border: 1px solid black;
+    width: 50px;
+    height: 50px;
+}
+
+
+.board-primeira, .board-segunda,.board-terceira,.board-quarta,.board-quinta,.board-sexta,.board-sete,.board-oito,.board-nove,.board-decima,.board-letras{
+    display: flex;
+}
