@@ -19,3 +19,39 @@
 .board-primeira, .board-segunda,.board-terceira,.board-quarta,.board-quinta,.board-sexta,.board-sete,.board-oito,.board-nove,.board-decima,.board-letras{
     display: flex;
 }
+
+.letra{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.numero{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.selecionar{
+    width: 50px;
+    height: 50px;
+    background-color: #8DCCAD;
+}
+
+
+.resposta{
+    width: 125px;
+    height: 75px;
+    background-color: green;
+}
+
+.zerar{
+    width: 125px;
+    height: 75px;
+    background-color: red;
+}
